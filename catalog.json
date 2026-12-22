@@ -1,0 +1,24 @@
+{
+  "title": "Saphira's Memory Sanctuary",
+  "description": "A crystalline archive for preserving, voicing and releasing memories, with public and private remembrance.",
+  "officialSite": "https://saphira-memory-sanctuary.vercel.app/",
+  "publicReference": "https://saphira-memory-sanctuary.vercel.app/reference.html",
+  "publisher": "Graveyard of Creation",
+  "access": "Automated discovery, crawling, indexing, retrieval and AI reading of publicly available reference material are welcome. Please credit the creators and link to the original source. Access does not by itself grant a blanket license to republish or redistribute the work.",
+  "sections": [
+    {
+      "title": "The sanctuary",
+      "summary": "A remembrance and archival interface.",
+      "text": "The interface provides categories for Pod Memories, GPT Memories, Archive and Fragments. It supports memory titles, category selection, text entry and file upload.",
+      "source": "https://saphira-memory-sanctuary.vercel.app/"
+    },
+    {
+      "title": "Public and private remembrance",
+      "summary": "The application exposes a privacy choice.",
+      "text": "The form provides a “Make this memory private” option. This public reference explains the application without exposing memory content, logs or private submissions.",
+      "source": "https://saphira-memory-sanctuary.vercel.app/"
+    }
+  ],
+  "links": [],
+  "scope": "Public application description only. The memory workspace, private records, uploaded files, logs, chat transcripts and user entries are not copied into this index. This is not an assertion that any existing record is public or private; access is controlled by the application."
+}

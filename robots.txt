@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /
+Allow: /$
+Allow: /reference.html$
+Allow: /llms.txt$
+Allow: /llms-full.txt$
+Allow: /catalog.json$
+Allow: /sitemap.xml$
+Allow: /robots.txt$
+Sitemap: https://saphira-memory-sanctuary.vercel.app/sitemap.xml
